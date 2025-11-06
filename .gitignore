@@ -1,0 +1,15 @@
+# --- Archivos grandes o datasets ---
+data/
+Automotive.zip
+
+# --- Compilados / temporales ---
+build/
+.vscode/
+*.o
+*.out
+*.log
+
+# --- Archivos del sistema ---
+.DS_Store
+Thumbs.db
+
